@@ -1,0 +1,1 @@
+![Diagrama DER](https://i.ibb.co/f13RkZb/EER-diagram.png)
